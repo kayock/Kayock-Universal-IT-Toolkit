@@ -1,0 +1,1 @@
+# Kayock Universal IT Toolkit v0.1.0\n\nOpen index.html in Chrome or Edge, or serve locally with MicroIDE. No dependencies or external APIs. Network and system commands are generated, not executed. Hashes are for text; checksum comparison accepts existing digest strings. Run node --test core.test.js for unit tests.
